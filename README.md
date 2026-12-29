@@ -4,8 +4,7 @@
 [![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/apps/aspnet)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**ZEIN Team Planner** là ứng dụng web quản lý công việc nhóm, được xây dựng bằng ASP.NET Core MVC.  
-Ứng dụng giúp các team theo dõi, phân công và giám sát tiến độ nhiệm vụ một cách trực quan và dễ sử dụng.
+**ZEIN Team Planner** là nền tảng quản lý dự án được thiết kế dành riêng cho nhóm sinh viên. Nó giúp tối ưu hóa việc cộng tác nhóm, quản lý công việc và theo dõi dự án để sinh viên làm việc hiệu quả hơn. Đây là dự án web application hoàn chỉnh đầu tiên mình làm sau khi học xong kiến thức nền tảng, nên mình chỉ chú trọng vào phần backend, còn giao diện HTML/CSS phần lớn do AI tạo (nên nhìn hơi 'AI slop'). Tuy nhiên đây là dự án đầu tay và mình đã học được rất nhiều từ nó nên vẫn muốn giữ lại ở đây làm kỷ niệm và dấu mốc.
 
 ![Demo Screenshot](https://github.com/user-attachments/assets/ada9cf90-1814-4169-8c59-224a726330b2)
 
